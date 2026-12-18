@@ -1,0 +1,2 @@
+DOMAIN = "surplife"
+DEFAULT_PORT = 5577

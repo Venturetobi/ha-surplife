@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SurpLife LAN",
+        "description": "Lokale Verbindung zum LED-Controller \u00fcber TCP.",
+        "data": {
+          "host": "IP-Adresse",
+          "port": "TCP-Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Keine g\u00fcltige Statusantwort erhalten. IP, Port und Home-Assistant-Protokoll pr\u00fcfen."
+    }
+  }
+}
